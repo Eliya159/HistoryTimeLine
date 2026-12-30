@@ -1,0 +1,6 @@
+{
+  "name": "מסע בזמן: תעלומות ההיסטוריה",
+  "description": "משחק הרפתקאות וחידות היסטורי בתלת-ממד בעברית: חקרו את מצרים העתיקה, יוון הקלאסית, ימי הביניים ותקופת הרנסאנס.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
